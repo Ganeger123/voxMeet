@@ -1,0 +1,218 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LinguaConnect Design System
+   A warm, social language exchange app with coral/teal palette */
+
+@layer base {
+  :root {
+    /* Core colors - Warm & Inviting */
+    --background: 30 30% 98%;
+    --foreground: 220 25% 12%;
+
+    /* Cards and surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 12%;
+
+    /* Primary - Coral/Salmon */
+    --primary: 12 76% 61%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Teal */
+    --secondary: 174 62% 47%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted surfaces */
+    --muted: 30 20% 94%;
+    --muted-foreground: 220 15% 46%;
+
+    /* Accent - Warm Orange */
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 12 76% 61%;
+
+    --radius: 0.75rem;
+
+    /* Custom semantic tokens */
+    --coral: 12 76% 61%;
+    --coral-light: 12 76% 90%;
+    --coral-dark: 12 76% 45%;
+    
+    --teal: 174 62% 47%;
+    --teal-light: 174 62% 90%;
+    --teal-dark: 174 62% 35%;
+    
+    --peach: 25 100% 94%;
+    --mint: 174 62% 95%;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(12 76% 61%) 0%, hsl(25 95% 53%) 50%, hsl(174 62% 47%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(30 30% 98%) 100%);
+    --gradient-surface: linear-gradient(135deg, hsl(30 30% 98%) 0%, hsl(174 62% 95%) 100%);
+    
+    --shadow-soft: 0 4px 20px -4px hsl(12 76% 61% / 0.15);
+    --shadow-card: 0 8px 32px -8px hsl(220 25% 12% / 0.1);
+    --shadow-elevated: 0 20px 40px -12px hsl(220 25% 12% / 0.15);
+
+    /* Sidebar */
+    --sidebar-background: 30 30% 98%;
+    --sidebar-foreground: 220 25% 20%;
+    --sidebar-primary: 12 76% 61%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 174 62% 95%;
+    --sidebar-accent-foreground: 174 62% 35%;
+    --sidebar-border: 30 20% 90%;
+    --sidebar-ring: 12 76% 61%;
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 30 20% 95%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 30 20% 95%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 30 20% 95%;
+
+    --primary: 12 76% 65%;
+    --primary-foreground: 220 25% 8%;
+
+    --secondary: 174 62% 50%;
+    --secondary-foreground: 220 25% 8%;
+
+    --muted: 220 25% 18%;
+    --muted-foreground: 30 15% 60%;
+
+    --accent: 25 95% 58%;
+    --accent-foreground: 220 25% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 25% 20%;
+    --input: 220 25% 20%;
+    --ring: 12 76% 65%;
+
+    --coral-light: 12 76% 25%;
+    --teal-light: 174 62% 20%;
+    --peach: 25 50% 15%;
+    --mint: 174 40% 12%;
+
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 30 20% 90%;
+    --sidebar-primary: 12 76% 65%;
+    --sidebar-primary-foreground: 220 25% 8%;
+    --sidebar-accent: 220 25% 15%;
+    --sidebar-accent-foreground: 30 20% 90%;
+    --sidebar-border: 220 25% 18%;
+    --sidebar-ring: 12 76% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-hero);
+  }
+
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+
+  .bg-gradient-surface {
+    background-image: var(--gradient-surface);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 3s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.5s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.6s ease-out;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,74 @@
+{
+    "auth": {
+        "invalid_token": "Invalid token",
+        "token_expired": "Token has expired",
+        "unauthorized": "Unauthorized access",
+        "user_not_found": "User not found",
+        "invalid_credentials": "Invalid credentials",
+        "email_exists": "Email already registered",
+        "phone_exists": "Phone number already registered",
+        "registration_success": "Registration successful",
+        "login_success": "Login successful",
+        "logout_success": "Logout successful"
+    },
+    "validation": {
+        "required_field": "{{field}} is required",
+        "invalid_email": "Invalid email address",
+        "invalid_phone": "Invalid phone number",
+        "password_too_short": "Password must be at least 8 characters",
+        "invalid_language": "Unsupported language",
+        "invalid_country": "Invalid country"
+    },
+    "user": {
+        "profile_updated": "Profile updated successfully",
+        "languages_updated": "Languages updated successfully",
+        "status_updated": "Status updated successfully",
+        "not_found": "User not found"
+    },
+    "message": {
+        "sent": "Message sent",
+        "marked_read": "Marked as read",
+        "conversation_not_found": "Conversation not found",
+        "empty_content": "Message cannot be empty"
+    },
+    "call": {
+        "initiated": "Call initiated",
+        "accepted": "Call accepted",
+        "rejected": "Call rejected",
+        "ended": "Call ended",
+        "user_busy": "User is busy",
+        "not_found": "Call not found"
+    },
+    "event": {
+        "created": "Event created successfully",
+        "updated": "Event updated successfully",
+        "joined": "Joined event successfully",
+        "left": "Left event successfully",
+        "deleted": "Event deleted successfully",
+        "not_found": "Event not found",
+        "full": "Event is full",
+        "already_joined": "Already joined this event",
+        "not_host": "You are not the host of this event"
+    },
+    "session": {
+        "started": "Session started",
+        "ended": "Session ended",
+        "joined": "Joined session successfully",
+        "left": "Left session successfully",
+        "not_found": "Session not found",
+        "not_participant": "You are not a participant in this event"
+    },
+    "notification": {
+        "new_message": "New message from {{sender}}",
+        "incoming_call": "Incoming call from {{caller}}",
+        "event_reminder": "Event {{title}} starts in {{time}} minutes",
+        "marked_read": "Notification marked as read",
+        "all_marked_read": "All notifications marked as read"
+    },
+    "error": {
+        "server_error": "Internal server error",
+        "not_found": "Resource not found",
+        "bad_request": "Bad request",
+        "forbidden": "Forbidden"
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "auth": {
+        "invalid_token": "Token ou a pa valid",
+        "token_expired": "Token ou a ekspire",
+        "unauthorized": "Ou pa gen otorizasyon",
+        "user_not_found": "Itilizatè pa jwenn",
+        "invalid_credentials": "Idantifyan pa kòrèk",
+        "email_exists": "Imel sa a deja anrejistre",
+        "phone_exists": "Nimewo telefòn sa a deja anrejistre",
+        "registration_success": "Enskripsyon reyisi",
+        "login_success": "Koneksyon reyisi",
+        "logout_success": "Dekoneksyon reyisi"
+    },
+    "validation": {
+        "required_field": "{{field}} obligatwa",
+        "invalid_email": "Imel pa valid",
+        "invalid_phone": "Nimewo telefòn pa valid",
+        "password_too_short": "Modpas dwe genyen omwen 8 karaktè",
+        "invalid_language": "Lang pa sipòte",
+        "invalid_country": "Peyi pa valid"
+    },
+    "user": {
+        "profile_updated": "Pwofil mete ajou",
+        "languages_updated": "Lang yo mete ajou",
+        "status_updated": "Estati mete ajou",
+        "not_found": "Itilizatè pa jwenn"
+    },
+    "message": {
+        "sent": "Mesaj voye",
+        "marked_read": "Make tankou li",
+        "conversation_not_found": "Konvèsasyon pa jwenn",
+        "empty_content": "Mesaj pa ka vid"
+    },
+    "call": {
+        "initiated": "Apèl kòmanse",
+        "accepted": "Apèl aksepte",
+        "rejected": "Apèl refize",
+        "ended": "Apèl fini",
+        "user_busy": "Itilizatè okipe",
+        "not_found": "Apèl pa jwenn"
+    },
+    "event": {
+        "created": "Evènman kreye",
+        "updated": "Evènman mete ajou",
+        "joined": "Ou rantre nan evènman an",
+        "left": "Ou kite evènman an",
+        "deleted": "Evènman efase",
+        "not_found": "Evènman pa jwenn",
+        "full": "Evènman plen",
+        "already_joined": "Ou deja nan evènman sa a",
+        "not_host": "Ou pa òganizatè evènman sa a"
+    },
+    "session": {
+        "started": "Sesyon kòmanse",
+        "ended": "Sesyon fini",
+        "joined": "Ou rantre nan sesyon an",
+        "left": "Ou kite sesyon an",
+        "not_found": "Sesyon pa jwenn",
+        "not_participant": "Ou pa patisipan nan evènman sa a"
+    },
+    "notification": {
+        "new_message": "Nouvo mesaj de {{sender}}",
+        "incoming_call": "Apèl k ap vini de {{caller}}",
+        "event_reminder": "Evènman {{title}} ap kòmanse nan {{time}} minit",
+        "marked_read": "Notifikasyon make tankou li",
+        "all_marked_read": "Tout notifikasyon yo make tankou li"
+    },
+    "error": {
+        "server_error": "Erè nan sèvè a",
+        "not_found": "Pa jwenn",
+        "bad_request": "Demann pa bon",
+        "forbidden": "Entèdi"
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "auth": {
+        "invalid_token": "Jeton invalide",
+        "token_expired": "Le jeton a expiré",
+        "unauthorized": "Accès non autorisé",
+        "user_not_found": "Utilisateur introuvable",
+        "invalid_credentials": "Identifiants invalides",
+        "email_exists": "Email déjà enregistré",
+        "phone_exists": "Numéro de téléphone déjà enregistré",
+        "registration_success": "Inscription réussie",
+        "login_success": "Connexion réussie",
+        "logout_success": "Déconnexion réussie"
+    },
+    "validation": {
+        "required_field": "{{field}} est requis",
+        "invalid_email": "Adresse email invalide",
+        "invalid_phone": "Numéro de téléphone invalide",
+        "password_too_short": "Le mot de passe doit contenir au moins 8 caractères",
+        "invalid_language": "Langue non supportée",
+        "invalid_country": "Pays invalide"
+    },
+    "user": {
+        "profile_updated": "Profil mis à jour avec succès",
+        "languages_updated": "Langues mises à jour avec succès",
+        "status_updated": "Statut mis à jour avec succès",
+        "not_found": "Utilisateur introuvable"
+    },
+    "message": {
+        "sent": "Message envoyé",
+        "marked_read": "Marqué comme lu",
+        "conversation_not_found": "Conversation introuvable",
+        "empty_content": "Le message ne peut pas être vide"
+    },
+    "call": {
+        "initiated": "Appel initié",
+        "accepted": "Appel accepté",
+        "rejected": "Appel rejeté",
+        "ended": "Appel terminé",
+        "user_busy": "Utilisateur occupé",
+        "not_found": "Appel introuvable"
+    },
+    "event": {
+        "created": "Événement créé avec succès",
+        "updated": "Événement mis à jour avec succès",
+        "joined": "Événement rejoint avec succès",
+        "left": "Événement quitté avec succès",
+        "deleted": "Événement supprimé avec succès",
+        "not_found": "Événement introuvable",
+        "full": "Événement complet",
+        "already_joined": "Déjà inscrit à cet événement",
+        "not_host": "Vous n'êtes pas l'hôte de cet événement"
+    },
+    "session": {
+        "started": "Session démarrée",
+        "ended": "Session terminée",
+        "joined": "Session rejointe avec succès",
+        "left": "Session quittée avec succès",
+        "not_found": "Session introuvable",
+        "not_participant": "Vous n'êtes pas participant à cet événement"
+    },
+    "notification": {
+        "new_message": "Nouveau message de {{sender}}",
+        "incoming_call": "Appel entrant de {{caller}}",
+        "event_reminder": "L'événement {{title}} commence dans {{time}} minutes",
+        "marked_read": "Notification marquée comme lue",
+        "all_marked_read": "Toutes les notifications marquées comme lues"
+    },
+    "error": {
+        "server_error": "Erreur interne du serveur",
+        "not_found": "Ressource introuvable",
+        "bad_request": "Mauvaise requête",
+        "forbidden": "Interdit"
+    }
+}

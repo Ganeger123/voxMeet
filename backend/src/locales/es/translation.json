@@ -1,0 +1,74 @@
+{
+    "auth": {
+        "invalid_token": "Token inválido",
+        "token_expired": "El token ha expirado",
+        "unauthorized": "Acceso no autorizado",
+        "user_not_found": "Usuario no encontrado",
+        "invalid_credentials": "Credenciales inválidas",
+        "email_exists": "Email ya registrado",
+        "phone_exists": "Número de teléfono ya registrado",
+        "registration_success": "Registro exitoso",
+        "login_success": "Inicio de sesión exitoso",
+        "logout_success": "Cierre de sesión exitoso"
+    },
+    "validation": {
+        "required_field": "{{field}} es requerido",
+        "invalid_email": "Dirección de email inválida",
+        "invalid_phone": "Número de teléfono inválido",
+        "password_too_short": "La contraseña debe tener al menos 8 caracteres",
+        "invalid_language": "Idioma no soportado",
+        "invalid_country": "País inválido"
+    },
+    "user": {
+        "profile_updated": "Perfil actualizado exitosamente",
+        "languages_updated": "Idiomas actualizados exitosamente",
+        "status_updated": "Estado actualizado exitosamente",
+        "not_found": "Usuario no encontrado"
+    },
+    "message": {
+        "sent": "Mensaje enviado",
+        "marked_read": "Marcado como leído",
+        "conversation_not_found": "Conversación no encontrada",
+        "empty_content": "El mensaje no puede estar vacío"
+    },
+    "call": {
+        "initiated": "Llamada iniciada",
+        "accepted": "Llamada aceptada",
+        "rejected": "Llamada rechazada",
+        "ended": "Llamada finalizada",
+        "user_busy": "Usuario ocupado",
+        "not_found": "Llamada no encontrada"
+    },
+    "event": {
+        "created": "Evento creado exitosamente",
+        "updated": "Evento actualizado exitosamente",
+        "joined": "Te uniste al evento exitosamente",
+        "left": "Dejaste el evento exitosamente",
+        "deleted": "Evento eliminado exitosamente",
+        "not_found": "Evento no encontrado",
+        "full": "Evento lleno",
+        "already_joined": "Ya te uniste a este evento",
+        "not_host": "No eres el anfitrión de este evento"
+    },
+    "session": {
+        "started": "Sesión iniciada",
+        "ended": "Sesión finalizada",
+        "joined": "Te uniste a la sesión exitosamente",
+        "left": "Dejaste la sesión exitosamente",
+        "not_found": "Sesión no encontrada",
+        "not_participant": "No eres participante en este evento"
+    },
+    "notification": {
+        "new_message": "Nuevo mensaje de {{sender}}",
+        "incoming_call": "Llamada entrante de {{caller}}",
+        "event_reminder": "El evento {{title}} comienza en {{time}} minutos",
+        "marked_read": "Notificación marcada como leída",
+        "all_marked_read": "Todas las notificaciones marcadas como leídas"
+    },
+    "error": {
+        "server_error": "Error interno del servidor",
+        "not_found": "Recurso no encontrado",
+        "bad_request": "Solicitud incorrecta",
+        "forbidden": "Prohibido"
+    }
+}
